@@ -1,0 +1,30 @@
+# Student Grade Calculator
+
+name = input("Enter student name: ")
+
+m1 = float(input("Enter marks in Subject 1: "))
+m2 = float(input("Enter marks in Subject 2: "))
+m3 = float(input("Enter marks in Subject 3: "))
+m4 = float(input("Enter marks in Subject 4: "))
+m5 = float(input("Enter marks in Subject 5: "))
+
+total = m1 + m2 + m3 + m4 + m5
+average = total / 5
+
+print("\n--- Student Result ---")
+print("Name:", name)
+print("Total Marks:", total, "/ 500")
+print("Average:", average)
+
+if average >= 90:
+    grade = "A"
+elif average >= 80:
+    grade = "B"
+elif average >= 70:
+    grade = "C"
+elif average >= 60:
+    grade = "D"
+else:
+    grade = "F"
+
+print("Grade:", grade)
